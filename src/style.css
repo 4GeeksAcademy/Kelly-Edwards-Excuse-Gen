@@ -1,5 +1,45 @@
+/* Drop shadow for dynamic title */
+#dynamicTitle {
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    font-weight: bold;
+    font-size: 7rem;
+    color: #222;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+#excuse {
+    background: rgba(255,255,255,0.7);
+    padding: 8px 24px;
+    border-radius: 10px;
+    color: #222;
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+    margin-bottom: 16px;
+}
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+    background: url('https://img.freepik.com/free-photo/finger-with-emotion-red-background_1150-6909.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#generateBtn {
+    background-color: #007bff;
+    color: #fff;
+    display: inline-block;
+    position: relative;
+    margin: 10px;
+    padding: 0 20px;
+    text-align: center;
+    text-decoration: none;
+    font: bold 12px/25px Arial, sans-serif;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    border-radius: 30px;
+    box-shadow: 1px 1px 1px rgba(0,0,0, .29), inset 1px 1px 1px rgba(255,255,255, .44);
+    transition: all 0.15s ease;
+    opacity: 0.95;
 }
